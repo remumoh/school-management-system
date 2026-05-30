@@ -25,11 +25,11 @@ Uses dynamic wildcard subdomain mapping (e.g., `schoolname.sis.localhost` or `go
 ## Group Members                                
         Name                                      Id
     1. Astawus Amsalu-------------------------- 1352/16
-    2. Yeabtsega Tolera------------------------
+    2. Yeabtsega Tolera------------------------ 3865/16
     3. Asamenew Zerihun------------------------	1335/16
-    4. Yididya G.tsadik------------------------
-    5. Remedan Mohamed-------------------------
-    6. Geza
+    4. Yididya G.tsadik------------------------ 3884/16
+    5. Remedan Mohamed------------------------- 3310/16
+    6. Gizachew Demisie------------------------ 0651/15
 
 ---
 
